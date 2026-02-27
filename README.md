@@ -1,0 +1,2 @@
+# Python-Fundamentals-Capstone-Project---Survey-Feedback-Analyzer
+Survey Feedback Analyzer is a Python-based capstone project that collects, cleans, and analyzes customer feedback data. It performs text preprocessing, word frequency analysis, rating validation, and calculates average satisfaction scores using Pandas. A beginner-friendly project demonstrating core Python and data analysis fundamentals.
